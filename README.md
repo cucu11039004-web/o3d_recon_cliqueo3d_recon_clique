@@ -1,0 +1,2 @@
+# o3d_recon_cliqueo3d_recon_clique
+基于open3d三维重建系统的diy乱测，把其中的配准模块替换成了基于最大团的方法配准(来源CVPR2023 best paper)
